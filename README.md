@@ -2,7 +2,7 @@
 
 
 # Vue.js 2 Web Development Projects
-This is the code repository for [Vue.js 2 Web Development Projects](https://www.packtpub.com/web-development/vuejs-2-web-development-projects?utm_source=github&utm_medium=repository&utm_campaign=9781787127463), published by [Packt](https://www.packtpub.com/?utm_source=github). It contains all the supporting project files necessary to work through the book from start to finish.
+This is the code repository for [Vue.js 2 Web Development Projects](https://www.packtpub.com/en-us/product/vuejs-2-web-development-projects-9781787129443), published by [Packt](https://www.packtpub.com/?utm_source=github). It contains all the supporting project files necessary to work through the book from start to finish.
 ## About the Book
 Do you want to make your web application amazingly responsive? Are you unhappy with your app's performance and looking forward to trying out ways to make your app more powerful? Then Vue.js, a framework for building user interfaces, is a great choice, and this book is the ideal way to put it through its paces.
 
@@ -22,6 +22,16 @@ The code will look like the following:
 ```
 
 To follow this book, you will only need a text or code editor (Visual Studio Code and Atom are recommended) and a web browser (preferably the latest version of Firefox or Chrome for the development tools).
+
+## Table of Contents
+Getting Started with Vue  
+Project 1 - Markdown Notebook  
+Project 2 - Castle Duel Browser Game  
+Advanced Project Setup  
+Project 3 - Support Center  
+Project 4 - Geolocated Blog  
+Project 5 - Online Shop and Scaling Up  
+Project 6 - Real-time Dashboard with Meteor
 
 ## Related Products
 * [Vue.js 2 and Bootstrap 4 Web Development](https://www.packtpub.com/web-development/vuejs-2-and-bootstrap-4-web-development?utm_source=github&utm_medium=repository&utm_campaign=9781788290920)

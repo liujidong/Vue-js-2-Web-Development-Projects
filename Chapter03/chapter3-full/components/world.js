@@ -1,15 +1,15 @@
-Vue.component('castle', {
+const regMap2 = {'castle': {
   template: `<div class="castle" :class="'player-' + index">
     <img class="building" :src="'svg/castle' + index + '.svg'" />
     <img class="ground" :src="'svg/ground' + index + '.svg'" />
     <castle-banners :player="player" />
   </div>`,
   props: ['player', 'index'],
-})
+},
 
 /* --- STATS --- */
 
-Vue.component('castle-banners', {
+'castle-banners': {
   template: `<div class="banners">
     <!-- Food -->
     <img class="food-icon" src="svg/food-icon.svg" />
@@ -30,9 +30,9 @@ Vue.component('castle-banners', {
       return this.player.health / maxHealth
     },
   }
-})
+},
 
-Vue.component('bubble', {
+'bubble': {
   template: `<div class="stat-bubble" :class="type + '-bubble'" :style="bubbleStyle">
     <img :src="'svg/' + type + '-bubble.svg'" />
     <div class="counter">{{ value }}</div>
@@ -45,9 +45,9 @@ Vue.component('bubble', {
       }
     },
   },
-})
+},
 
-Vue.component('banner-bar', {
+'banner-bar': {
   template: '#banner',
   props: ['color', 'ratio'],
   computed: {
@@ -75,16 +75,9 @@ Vue.component('banner-bar', {
   created () {
     this.height = this.targetHeight
   },
-})
+},
 
-/* --- CLOUDS --- */
-
-const cloudAnimationDurations = {
-  min: 10000,
-  max: 50000,
-}
-
-Vue.component('cloud', {
+'cloud': {
   template: `<div class="cloud" :class="'cloud-' + type" :style="style">
     <img :src="'svg/cloud' + type + '.svg'" @load="initPosition" />
   </div>`,
@@ -143,4 +136,11 @@ Vue.component('cloud', {
     // So it begins midway
     this.startAnimation(-Math.random() * cloudAnimationDurations.min)
   },
-})
+}}
+
+  /* --- CLOUDS --- */
+
+  const cloudAnimationDurations = {
+    min: 10000,
+    max: 50000,
+  }

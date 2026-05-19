@@ -1,8 +1,8 @@
 // View
-new Vue({
+const app = Vue.createApp({
   name: 'game',
 
-  el: '#app',
+  //el: '#app',
 
   template: `<div id="#app" :class="cssClass">
     <top-bar :turn="turn" :current-player-index="currentPlayerIndex" :players="players" />
@@ -30,7 +30,7 @@ new Vue({
     </transition>
   </div>`,
 
-  data: state,
+  data(){  return  state},
 
   computed: {
     cssClass () {
@@ -57,8 +57,15 @@ new Vue({
   mounted () {
     beginGame()
   },
-})
+});
 
+for (let key in regMap) {
+  app.component(key,regMap[key]);
+}
+for (let key in regMap2) {
+  app.component(key,regMap2[key]);
+}
+const vm = app.mount('#app');
 var overlayCloseHandlers = {
   'player-turn' () {
     if (state.turn > 1) {
