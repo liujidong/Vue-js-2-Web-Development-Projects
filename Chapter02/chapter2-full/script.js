@@ -27,7 +27,7 @@ new Vue({
 
     notePreview () {
       // Markdown rendered to HTML
-      return this.selectedNote ? marked(this.selectedNote.content) : ''
+      return this.selectedNote ? marked.parse(this.selectedNote.content) : ''
     },
 
     sortedNotes () {
