@@ -1,5 +1,5 @@
 import path from 'path'
-import Datastore from 'nedb'
+import Datastore from '@seald-io/nedb'
 
 import { promiseMethod } from '../utils/promise'
 
@@ -36,7 +36,7 @@ export function collectionFactory (name, index = null, persistence = true) {
   }
 
   if (persistence) {
-    collection.persistence.setAutocompactionInterval(COMPACTION_INTERVAL)
+    collection.setAutocompactionInterval(COMPACTION_INTERVAL)
   }
 
   return collection

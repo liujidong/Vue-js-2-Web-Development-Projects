@@ -6,7 +6,7 @@ var cardUid = 0
 var currentPlayingCard = null
 
 // The consolidated state of our app
-var state = {
+var state = Vue.reactive({
   // UI
   activeOverlay: null,
   // World
@@ -51,4 +51,4 @@ var state = {
   drawPile: pile,
   discardPile: {},
   canPlay: false,
-}
+})

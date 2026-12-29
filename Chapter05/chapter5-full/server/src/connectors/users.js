@@ -1,4 +1,4 @@
-import bcrypt from 'bcrypt'
+import bcrypt from 'bcryptjs'
 import { Users } from '../providers'
 import * as Tickets from './tickets'
 

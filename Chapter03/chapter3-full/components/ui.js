@@ -60,8 +60,12 @@ const regMap = {
       <slot></slot>
     </div>
   </div>`,
+    mounted() {
+      console.log('[遮罩层] overlay 已挂载，可点击')
+    },
     methods: {
       handleClick() {
+        console.log('[遮罩层] 收到点击')
         this.$emit('close')
       },
     },
